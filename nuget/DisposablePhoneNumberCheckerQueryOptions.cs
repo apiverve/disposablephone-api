@@ -11,7 +11,7 @@ namespace APIVerve.API.DisposablePhoneNumberChecker
     public class DisposablePhoneNumberCheckerQueryOptions
     {
         /// <summary>
-        /// The phone number to check, in E.164 format (e.g., +12085813945), or in national format together with country
+        /// The phone number to check, in E.164 format (e.g., +12085813945), or in national format together with country. A bare 10-digit North American number without country is also checked as +1; passing country is still recommended
         /// </summary>
         [JsonProperty("phone")]
         public string Phone { get; set; }
