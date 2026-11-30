@@ -33,7 +33,9 @@ paths:
           required: true
           description: >-
             The phone number to check, in E.164 format (e.g., +12085813945), or
-            in national format together with country
+            in national format together with country. A bare 10-digit North
+            American number without country is also checked as +1; passing
+            country is still recommended
           example: '+12085813945'
         - name: country
           in: query
