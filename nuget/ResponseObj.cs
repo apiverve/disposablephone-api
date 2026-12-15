@@ -46,6 +46,9 @@ namespace APIVerve.API.DisposablePhoneNumberChecker
 
         [JsonProperty("isRiskyRange")]
         public bool? IsRiskyRange { get; set; }
+
+        [JsonProperty("interpretedAs")]
+        public string InterpretedAs { get; set; }
     }
 
     public partial class Premium
