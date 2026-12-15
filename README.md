@@ -216,7 +216,8 @@ A real response from the Disposable Phone Number Checker API:
     "isDisposable": true,
     "firstSeen": "2024-01-30",
     "listedInRange": 12,
-    "isRiskyRange": true
+    "isRiskyRange": true,
+    "interpretedAs": "+12085813945"
   }
 }
 ```
