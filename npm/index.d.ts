@@ -30,6 +30,7 @@ declare module '@apiverve/disposablephone' {
       firstSeen:     Date | null;
       listedInRange: number | null;
       isRiskyRange:  boolean | null;
+      interpretedAs: null | string;
   }
 
   export default class disposablephoneWrapper {

@@ -126,7 +126,8 @@ async function makeRequest() {
     "isDisposable": true,
     "firstSeen": "2024-01-30",
     "listedInRange": 12,
-    "isRiskyRange": true
+    "isRiskyRange": true,
+    "interpretedAs": "+12085813945"
   }
 }
 ```
