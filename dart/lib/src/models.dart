@@ -61,6 +61,7 @@ class DisposablephoneData {
   String? firstSeen;
   num? listedInRange;
   bool? isRiskyRange;
+  String? interpretedAs;
 
   DisposablephoneData({
     this.phone,
@@ -68,6 +69,7 @@ class DisposablephoneData {
     this.firstSeen,
     this.listedInRange,
     this.isRiskyRange,
+    this.interpretedAs,
   });
 
   factory DisposablephoneData.fromJson(Map<String, dynamic> json) => DisposablephoneData(
@@ -76,6 +78,7 @@ class DisposablephoneData {
       firstSeen: json['firstSeen'],
       listedInRange: json['listedInRange'],
       isRiskyRange: json['isRiskyRange'],
+      interpretedAs: json['interpretedAs'],
     );
 }
 

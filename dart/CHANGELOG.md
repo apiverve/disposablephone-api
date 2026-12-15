@@ -1,4 +1,4 @@
-## 1.2.7
+## 1.2.8
 
 - Initial release
 - Full API support for Disposable Phone Number Checker API

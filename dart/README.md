@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_disposablephone: ^1.2.7
+  apiverve_disposablephone: ^1.2.8
 ```
 
 Then run:
@@ -57,7 +57,8 @@ void main() async {
     "isDisposable": true,
     "firstSeen": "2024-01-30",
     "listedInRange": 12,
-    "isRiskyRange": true
+    "isRiskyRange": true,
+    "interpretedAs": "+12085813945"
   }
 }
 ```
